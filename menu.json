@@ -7,72 +7,77 @@
    "items": [
     {
      "name": "TEA",
-     "price": 35.0,
+     "price": 40.0,
      "notes": ""
     },
     {
      "name": "TEA WITH MINT",
-     "price": 40.0,
-     "notes": ""
-    },
-    {
-     "name": "TEA WITH MILK",
-     "price": 55.0,
-     "notes": ""
-    },
-    {
-     "name": "GREEN TEA",
-     "price": 40.0,
-     "notes": ""
-    },
-    {
-     "name": "ANIS",
-     "price": 40.0,
-     "notes": ""
-    },
-    {
-     "name": "HOT COCKTAIL",
-     "price": 60.0,
-     "notes": ""
-    },
-    {
-     "name": "CINNAMON",
-     "price": 55.0,
-     "notes": ""
-    },
-    {
-     "name": "MINT",
-     "price": 40.0,
-     "notes": ""
-    },
-    {
-     "name": "GINGER",
-     "price": 55.0,
-     "notes": ""
-    },
-    {
-     "name": "HELBA",
      "price": 45.0,
      "notes": ""
     },
     {
+     "name": "TEA WITH MILK",
+     "price": 70.0,
+     "notes": ""
+    },
+    {
+     "name": "GREEN TEA",
+     "price": 45.0,
+     "notes": ""
+    },
+    {
+     "name": "ANIS",
+     "price": 45.0,
+     "notes": ""
+    },
+    {
+     "name": "HOT COCKTAIL",
+     "price": 75.0,
+     "notes": ""
+    },
+    {
+     "name": "CINNAMON",
+     "price": 70.0,
+     "notes": ""
+    },
+    {
+     "name": "MINT",
+     "price": 45.0,
+     "notes": ""
+    },
+    {
+     "name": "GINGER",
+     "price": 65.0,
+     "notes": ""
+    },
+    {
+     "name": "HELBA",
+     "price": 50.0,
+     "notes": ""
+    },
+    {
      "name": "HOT CHOCOLATE",
-     "price": 85.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "HOT CIDER",
-     "price": 75.0,
+     "price": 90.0,
      "notes": ""
     },
     {
      "name": "SAHLAB",
-     "price": 75.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "KARAK",
-     "price": 70.0,
+     "price": 100.0,
+     "notes": ""
+    },
+    {
+     "name": "extra",
+     "price": 35.0,
      "notes": ""
     }
    ]
@@ -82,117 +87,117 @@
    "items": [
     {
      "name": "TURKISH COFFEE",
-     "price": 50.0,
+     "price": 70.0,
      "notes": ""
     },
     {
      "name": "TURKISH COFFEE DOUBLE",
-     "price": 65.0,
+     "price": 95.0,
      "notes": ""
     },
     {
      "name": "FRENCH COFFEE",
-     "price": 75.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "ICE COFFEE",
-     "price": 75.0,
+     "price": 90.0,
      "notes": ""
     },
     {
      "name": "ESPRESSO",
-     "price": 50.0,
+     "price": 70.0,
      "notes": ""
     },
     {
      "name": "ESPRESSO DOUBLE",
-     "price": 65.0,
+     "price": 95.0,
      "notes": ""
     },
     {
      "name": "NESCAFE",
-     "price": 85.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "MOCHA",
-     "price": 85.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "ICE MOCHA",
-     "price": 85.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "CORTADO",
-     "price": 75.0,
+     "price": 85.0,
      "notes": ""
     },
     {
      "name": "LATTE",
-     "price": 85.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "SPANISH LATTE",
-     "price": 85.0,
+     "price": 135.0,
      "notes": ""
     },
     {
      "name": "ICE SPANISH LATTE",
-     "price": 85.0,
+     "price": 135.0,
      "notes": ""
     },
     {
      "name": "ICE LATTE",
-     "price": 85.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "CAPPUCCINO",
-     "price": 85.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "ICE CAPPUCCINO",
-     "price": 85.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "SNICKERS COFFEE",
-     "price": 105.0,
+     "price": 150.0,
      "notes": ""
     },
     {
      "name": "FLAT WHITE",
-     "price": 85.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "HAZELNUT COFFEE",
-     "price": 75.0,
+     "price": 115.0,
      "notes": ""
     },
     {
      "name": "AMERICAN",
-     "price": 70.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "ICE AMERICAN",
-     "price": 70.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "MACCHIATO",
-     "price": 65.0,
+     "price": 75.0,
      "notes": ""
     },
     {
      "name": "MACCHIATO DOUBLE",
-     "price": 75.0,
+     "price": 95.0,
      "notes": ""
     }
    ]
@@ -202,32 +207,32 @@
    "items": [
     {
      "name": "SOFT DRINKS",
-     "price": 50.0,
+     "price": 65.0,
      "notes": ""
     },
     {
      "name": "V-COLA",
-     "price": 60.0,
+     "price": 75.0,
      "notes": ""
     },
     {
      "name": "FAYROZ-BIRELL",
-     "price": 55.0,
+     "price": 75.0,
      "notes": ""
     },
     {
      "name": "MOUSYY",
-     "price": 60.0,
+     "price": 75.0,
      "notes": ""
     },
     {
      "name": "RED BULL",
-     "price": 95.0,
+     "price": 120.0,
      "notes": ""
     },
     {
      "name": "MINERAL WATER",
-     "price": 20.0,
+     "price": 25.0,
      "notes": ""
     }
    ]
@@ -237,47 +242,47 @@
    "items": [
     {
      "name": "ORANGE",
-     "price": 75.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "STRAWBERRY",
-     "price": 75.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "MANGO",
-     "price": 80.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "GUAVA",
-     "price": 75.0,
-     "notes": ""
-    },
-    {
-     "name": "GUAVA WITH MINT",
-     "price": 80.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "GUAVA WITH MILK",
-     "price": 80.0,
+     "price": 120.0,
      "notes": ""
     },
     {
      "name": "LEMON",
-     "price": 65.0,
+     "price": 75.0,
      "notes": ""
     },
     {
      "name": "LEMON WITH MINT",
-     "price": 70.0,
+     "price": 95.0,
+     "notes": ""
+    },
+    {
+     "name": "BLUEBERRY",
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "BANANA WITH MILK",
-     "price": 75.0,
+     "price": 100.0,
      "notes": ""
     }
    ]
@@ -287,32 +292,32 @@
    "items": [
     {
      "name": "SUN SHINE",
-     "price": 65.0,
+     "price": 90.0,
      "notes": ""
     },
     {
      "name": "SCOTCH MINT",
-     "price": 65.0,
+     "price": 90.0,
      "notes": ""
     },
     {
      "name": "FLORIDA",
-     "price": 90.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "MOJITO",
-     "price": 75.0,
+     "price": 90.0,
      "notes": ""
     },
     {
      "name": "HONEY YOGURT",
-     "price": 80.0,
+     "price": 100.0,
      "notes": ""
     },
     {
      "name": "FRUITS YOGURT",
-     "price": 90.0,
+     "price": 125.0,
      "notes": ""
     }
    ]
@@ -322,27 +327,32 @@
    "items": [
     {
      "name": "MILK SHAKE VANILLA",
-     "price": 85.0,
+     "price": 110.0,
      "notes": ""
     },
     {
      "name": "MILK SHAKE FRUITS",
-     "price": 90.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "OREO SHAKE",
-     "price": 90.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "TWINKIEZ",
-     "price": 90.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "HOHOZ",
-     "price": 90.0,
+     "price": 125.0,
+     "notes": ""
+    },
+    {
+     "name": "snickers milk shake",
+     "price": 150.0,
      "notes": ""
     }
    ]
@@ -352,12 +362,12 @@
    "items": [
     {
      "name": "CHICKEN A LA CREME",
-     "price": 100.0,
+     "price": 150.0,
      "notes": ""
     },
     {
      "name": "MUSHROOM A LA CREME",
-     "price": 100.0,
+     "price": 135.0,
      "notes": ""
     }
    ]
@@ -367,27 +377,27 @@
    "items": [
     {
      "name": "COLESLAW",
-     "price": 60.0,
+     "price": 70.0,
      "notes": ""
     },
     {
      "name": "MAYONNAISE POTATOES",
-     "price": 60.0,
+     "price": 90.0,
      "notes": ""
     },
     {
      "name": "CHICKEN CAESAR SALAD",
-     "price": 170.0,
+     "price": 220.0,
      "notes": ""
     },
     {
      "name": "CHICKEN FIESTA SALAD",
-     "price": 170.0,
+     "price": 220.0,
      "notes": ""
     },
     {
      "name": "ITALIAN GREEN SALAD",
-     "price": 120.0,
+     "price": 135.0,
      "notes": ""
     }
    ]
@@ -397,27 +407,27 @@
    "items": [
     {
      "name": "FRENCH FRIES/WEDGES",
-     "price": 60.0,
+     "price": 90.0,
      "notes": ""
     },
     {
      "name": "CHEESE FRIES",
-     "price": 120.0,
+     "price": 140.0,
      "notes": ""
     },
     {
      "name": "RANCH FRIES",
-     "price": 120.0,
+     "price": 140.0,
      "notes": ""
     },
     {
      "name": "CHILI CHEESE FRIES",
-     "price": 145.0,
+     "price": 165.0,
      "notes": ""
     },
     {
      "name": "SPRING ROLLS",
-     "price": 90.0,
+     "price": 130.0,
      "notes": ""
     },
     {
@@ -432,17 +442,17 @@
    "items": [
     {
      "name": "CHEESE BURGER",
-     "price": 200.0,
+     "price": 250.0,
      "notes": ""
     },
     {
      "name": "DIABLO BBQ",
-     "price": 215.0,
+     "price": 285.0,
      "notes": ""
     },
     {
      "name": "ROYAL BACON",
-     "price": 230.0,
+     "price": 285.0,
      "notes": ""
     }
    ]
@@ -452,28 +462,23 @@
    "items": [
     {
      "name": "CHICKEN CORDON BLEU",
-     "price": 210.0,
+     "price": 285.0,
      "notes": ""
     },
     {
      "name": "CHICKEN HONEY MUSTARD",
-     "price": 210.0,
+     "price": 285.0,
      "notes": ""
     },
     {
      "name": "CHICKEN CRISPY",
-     "price": 210.0,
+     "price": 275.0,
      "notes": ""
     },
     {
      "name": "CHICKEN SUPREME",
-     "price": 195.0,
+     "price": 285.0,
      "notes": ""
-    },
-    {
-     "name": "ADD COMBO (FRIES+COLA)",
-     "price": 50.0,
-     "notes": "Add-on to any sandwich"
     }
    ]
   },
@@ -482,32 +487,32 @@
    "items": [
     {
      "name": "BEEF LASAGNA",
-     "price": 220.0,
+     "price": 300.0,
      "notes": ""
     },
     {
      "name": "CHICKEN LASAGNA",
-     "price": 220.0,
+     "price": 285.0,
      "notes": ""
     },
     {
      "name": "SPAGHETTI BOLOGNESE",
-     "price": 220.0,
+     "price": 265.0,
      "notes": ""
     },
     {
      "name": "ALFREDO",
-     "price": 220.0,
+     "price": 285.0,
      "notes": ""
     },
     {
      "name": "VALENTINO CHICKEN BUFFALO",
-     "price": 225.0,
+     "price": 285.0,
      "notes": ""
     },
     {
      "name": "NEGRESCO",
-     "price": 250.0,
+     "price": 275.0,
      "notes": ""
     }
    ]
@@ -517,32 +522,32 @@
    "items": [
     {
      "name": "CHICKEN MIX",
-     "price": 260.0,
+     "price": 325.0,
      "notes": "3 breast pieces, 3 tawook pieces - w/ rice"
     },
     {
      "name": "CHICKEN AND KOFTA",
-     "price": 260.0,
+     "price": 350.0,
      "notes": "3 breast pieces, 2 tawook pieces - w/ rice"
     },
     {
      "name": "GRILLED KOFTA",
-     "price": 265.0,
+     "price": 300.0,
      "notes": "300 gm - w/ rice"
     },
     {
      "name": "MIX GRILL",
-     "price": 285.0,
+     "price": 400.0,
      "notes": "2 breasts, 2 tawook, 2 kofta - w/ rice"
     },
     {
      "name": "CREAMY GRILLED CHICKEN",
-     "price": 260.0,
+     "price": 325.0,
      "notes": "w/ pasta choice"
     },
     {
      "name": "CORDON BLEU",
-     "price": 260.0,
+     "price": 350.0,
      "notes": "w/ pasta choice"
     },
     {
@@ -552,7 +557,7 @@
     },
     {
      "name": "MUSHROOM PICCATA",
-     "price": 390.0,
+     "price": 450.0,
      "notes": "w/ fries & rice"
     }
    ]
@@ -562,27 +567,27 @@
    "items": [
     {
      "name": "MARGHERITA",
-     "price": 190.0,
+     "price": 225.0,
      "notes": ""
     },
     {
      "name": "CHICKEN RANCH",
-     "price": 230.0,
+     "price": 300.0,
      "notes": ""
     },
     {
      "name": "SUPER PEPPERONI",
-     "price": 215.0,
+     "price": 300.0,
      "notes": ""
     },
     {
      "name": "QUATTRO FORMAGGI",
-     "price": 210.0,
+     "price": 275.0,
      "notes": ""
     },
     {
      "name": "SUPER BEEF",
-     "price": 220.0,
+     "price": 300.0,
      "notes": ""
     }
    ]
@@ -592,31 +597,51 @@
    "items": [
     {
      "name": "CHEESE CAKE",
-     "price": 100.0,
+     "price": 125.0,
      "notes": ""
     },
     {
      "name": "MOLTEN CAKE",
-     "price": 105.0,
+     "price": 135.0,
      "notes": ""
     },
     {
-     "name": "CHOCOLATE CAKE",
-     "price": 105.0,
+     "name": "chocolate cake",
+     "price": 135.0,
      "notes": ""
     },
     {
      "name": "UM ALI",
-     "price": 75.0,
+     "price": 95.0,
      "notes": ""
     },
     {
      "name": "UM ALI LARGE",
-     "price": 90.0,
+     "price": 120.0,
+     "notes": ""
+    },
+    {
+     "name": "ICE CREAM",
+     "price": 80.0,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "GAMES",
+   "items": [
+    {
+     "name": "bill 30 mins",
+     "price": 50.0,
+     "notes": ""
+    },
+    {
+     "name": "bill 1 hr",
+     "price": 100.0,
      "notes": ""
     }
    ]
   }
  ],
- "updated": "2026-12-19 20:53:27"
+ "updated": "2026-12-19 21:49:08"
 }
